@@ -81,8 +81,12 @@ export function App() {
       )}
 
       <div className="container">
-        <h1>
+        <h1 style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <mark>canvas-highlight</mark>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '10', textAlign: 'right', fontWeight: '400', fontSize: '10px' }}>
+            <a href='https://github.com/evitolins/canvas-highlight'>View on Github</a>
+            <a href='https://www.npmjs.com/package/canvas-highlight'>View on NPM</a>
+          </div>
         </h1>
         <div
           style={{
